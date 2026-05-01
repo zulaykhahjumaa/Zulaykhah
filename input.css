@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer{
+    .container{
+        background-color: hsl(0, 0%, 12%);
+    }
+
+    button{
+        background-color:hsl(0, 0%, 20%) ;
+        font-weight: 700;
+        width: 80%;
+        padding: 7px 0;
+        border-radius: 15px;
+    }
+
+    button:hover{
+        background-color: hsl(75, 94%, 57%);
+    }
+
+}
